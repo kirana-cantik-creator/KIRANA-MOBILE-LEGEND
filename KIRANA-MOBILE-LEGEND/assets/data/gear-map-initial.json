@@ -1,0 +1,546 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-16",
+  "sourceNote": "Disusun berdasarkan mekanik dan kategori perlengkapan standar Mobile Legends: Bang Bang. Angka cooldown/atribut spesifik dapat diperbarui mengikuti patch resmi berjalan.",
+  "items": [
+    {
+      "id": "item-blade-of-despair",
+      "name": "Blade of Despair",
+      "category": "Attack",
+      "price": 3010,
+      "attributes": [
+        "Physical Attack tinggi",
+        "Movement Speed tambahan"
+      ],
+      "passiveEffect": "Despair: Menyerang lawan dengan HP di bawah ambang tertentu meningkatkan Physical Attack secara signifikan selama beberapa detik.",
+      "usageNote": "Memaksimalkan burst dan eksekusi damage untuk hero Physical Damage atau Assassin/Fighter tertentu.",
+      "counterItems": [
+        "Antique Cuirass",
+        "Dominance Ice",
+        "Twilight Armor"
+      ],
+      "patchUpdated": "2026-12-16",
+      "sourceInfo": "Katalog Item MLBB (Terverifikasi)"
+    },
+    {
+      "id": "item-malefic-roar",
+      "name": "Malefic Roar",
+      "category": "Attack",
+      "price": 2060,
+      "attributes": [
+        "Physical Attack",
+        "Physical Penetration"
+      ],
+      "passiveEffect": "Armor Buster: Memperoleh tambahan Physical Penetration berdasarkan Physical Defense lawan hingga batas tertentu.",
+      "usageNote": "Sangat efektif menembus barisan Tank atau Fighter ber-Physical Defense tinggi di mid-to-late game.",
+      "counterItems": [
+        "Antique Cuirass",
+        "Queen's Wings"
+      ],
+      "patchUpdated": "2026-12-16",
+      "sourceInfo": "Katalog Item MLBB (Terverifikasi)"
+    },
+    {
+      "id": "item-holy-crystal",
+      "name": "Holy Crystal",
+      "category": "Magic",
+      "price": 2180,
+      "attributes": [
+        "Magic Power tinggi"
+      ],
+      "passiveEffect": "Mystery: Meningkatkan Magic Power secara persentase yang berskala seiring kenaikan level hero.",
+      "usageNote": "Item penguat Magic Power inti bagi Mage burst maupun hero dengan scaling Magic tinggi.",
+      "counterItems": [
+        "Athena's Shield",
+        "Radiant Armor"
+      ],
+      "patchUpdated": "2026-12-16",
+      "sourceInfo": "Katalog Item MLBB (Terverifikasi)"
+    },
+    {
+      "id": "item-dominance-ice",
+      "name": "Dominance Ice",
+      "category": "Defense",
+      "price": 2010,
+      "attributes": [
+        "Physical Defense",
+        "Mana",
+        "Movement Speed"
+      ],
+      "passiveEffect": "Arctic Cold: Mengurangi efek regen/shield lawan di sekitar serta menurunkan Attack Speed penyerang di dekat pengguna.",
+      "usageNote": "Item anti-heal sekaligus penahan Marksman/hero berbasis Attack Speed dan regen.",
+      "counterItems": [
+        "Mage jarak jauh / burst magic non-attack-speed"
+      ],
+      "patchUpdated": "2026-12-16",
+      "sourceInfo": "Katalog Item MLBB (Terverifikasi)"
+    },
+    {
+      "id": "item-athenas-shield",
+      "name": "Athena's Shield",
+      "category": "Defense",
+      "price": 2150,
+      "attributes": [
+        "HP",
+        "Magic Defense",
+        "HP Regen"
+      ],
+      "passiveEffect": "Shield: Saat menerima Magic Damage, mengaktifkan perisai yang mengurangi Magic Damage dalam durasi singkat.",
+      "usageNote": "Sangat efektif melawan Mage tipe burst (seperti Eudora) yang memberikan ledakan Magic dalam waktu singkat.",
+      "counterItems": [
+        "Magic damage bertipe DPS/berkelanjutan (lebih cocok Radiant Armor)"
+      ],
+      "patchUpdated": "2026-12-16",
+      "sourceInfo": "Katalog Item MLBB (Terverifikasi)"
+    },
+    {
+      "id": "item-tough-boots",
+      "name": "Tough Boots",
+      "category": "Movement",
+      "price": 700,
+      "attributes": [
+        "Movement Speed",
+        "Magic Defense"
+      ],
+      "passiveEffect": "Fortitude: Mengurangi durasi efek Crowd Control (seperti Slow atau Stun) yang diterima.",
+      "usageNote": "Sepatu defensif serbaguna untuk Roamer, Jungler, dan EXP Laner melawan tim dengan banyak CC.",
+      "counterItems": [
+        "Komposisi tanpa efek CC signifikan"
+      ],
+      "patchUpdated": "2026-12-16",
+      "sourceInfo": "Katalog Item MLBB (Terverifikasi)"
+    },
+    {
+      "id": "item-flame-retribution",
+      "name": "Flame Retribution (Blessing Jungle)",
+      "category": "Jungle",
+      "price": 0,
+      "attributes": [
+        "Efek Retribution Jungler"
+      ],
+      "passiveEffect": "Menyerap sebagian Attack/Magic Power target saat Retribution digunakan ke hero lawan (tergantung tipe blessing yang dipilih).",
+      "usageNote": "Wajib dimiliki Jungler dengan Battle Spell Retribution untuk mempercepat farming dan mengamankan Turtle/Lord.",
+      "counterItems": [
+        "Disiplin zoning objektif & penguasaan posisi oleh tim lawan"
+      ],
+      "patchUpdated": "2026-12-16",
+      "sourceInfo": "Mekanik Jungle MLBB (Terverifikasi)"
+    },
+    {
+      "id": "item-roam-favor",
+      "name": "Favor Roaming Blessing",
+      "category": "Roaming",
+      "price": 0,
+      "attributes": [
+        "Bonus Gold & EXP pasif saat paling rendah di tim",
+        "Efek Heal/Shield tambahan"
+      ],
+      "passiveEffect": "Memberikan tambahan pemulihan HP/Shield pada skill atau item penyembuh bagi rekan satu tim di sekitar.",
+      "usageNote": "Dipilih oleh Roamer Support/Healer untuk memperkuat sustain tim saat war.",
+      "counterItems": [
+        "Item anti-heal lawan (Dominance Ice / Sea Halberd)"
+      ],
+      "patchUpdated": "2026-12-16",
+      "sourceInfo": "Mekanik Roaming MLBB (Terverifikasi)"
+    }
+  ],
+  "builds": [
+    {
+      "id": "build-dmg-saber",
+      "title": "Eksekusi Cepat Assassin",
+      "heroId": "hero-saber",
+      "heroName": "Saber",
+      "buildType": "Damage",
+      "items": [
+        "Magic Shoes",
+        "Blade of the Heptaseas",
+        "Hunter Strike",
+        "Malefic Roar",
+        "Blade of Despair",
+        "Immortality"
+      ],
+      "emblem": "Assassin Emblem",
+      "talent": "Rupture / Master Assassin / Lethal Ignition",
+      "spell": "Retribution",
+      "explanation": "Mengoptimalkan Physical Penetration dan burst damage agar satu rangkaian kombo mampu menjatuhkan target inti lawan.",
+      "situation": "Digunakan saat musuh memiliki core tipis dan tim membutuhkan pengunci target cepat.",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "build-def-tigreal",
+      "title": "Benteng Inisiasi Frontline",
+      "heroId": "hero-tigreal",
+      "heroName": "Tigreal",
+      "buildType": "Defense",
+      "items": [
+        "Tough Boots",
+        "Dominance Ice",
+        "Athena's Shield",
+        "Antique Cuirass",
+        "Immortality",
+        "Radiant Armor"
+      ],
+      "emblem": "Tank Emblem",
+      "talent": "Firmness / Tenacity / Concussive Blast",
+      "spell": "Flicker",
+      "explanation": "Menggabungkan ketahanan fisik dan sihir dengan pengurangan durasi CC agar Tigreal dapat masuk membuka team fight.",
+      "situation": "Cocok untuk hampir semua komposisi ketika Tigreal berperan sebagai roamer inisiator utama.",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "build-sustain-balmond",
+      "title": "Sustain & Objektif EXP/Jungle",
+      "heroId": "hero-balmond",
+      "heroName": "Balmond",
+      "buildType": "Sustain",
+      "items": [
+        "Tough Boots",
+        "War Axe",
+        "Cursed Helmet",
+        "Brute Force Breastplate",
+        "Dominance Ice",
+        "Immortality"
+      ],
+      "emblem": "Fighter Emblem",
+      "talent": "Thrill / Festival of Blood / Brave Smite",
+      "spell": "Retribution",
+      "explanation": "Menyeimbangkan daya tahan dan damage berkelanjutan sehingga Balmond tetap kuat dalam pertarungan durasi menengah.",
+      "situation": "Efektif saat pertarungan berlangsung lama dan tim memprioritaskan kontes Turtle serta Lord.",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "build-crit-layla",
+      "title": "Critical Jarak Jauh Late Game",
+      "heroId": "hero-layla",
+      "heroName": "Layla",
+      "buildType": "Critical",
+      "items": [
+        "Swift Boots",
+        "Haas's Claws",
+        "Berserker's Fury",
+        "Windtalker",
+        "Malefic Roar",
+        "Wind of Nature"
+      ],
+      "emblem": "Marksman Emblem",
+      "talent": "Fatal / Weapons Master / Weakness Finder",
+      "spell": "Flicker",
+      "explanation": "Memaksimalkan peluang dan damage critical dari jarak aman untuk menghancurkan barisan lawan di fase akhir.",
+      "situation": "Dipakai pada Gold Lane ketika Layla mendapat perlindungan tim hingga memasuki late game.",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "build-as-layla",
+      "title": "Attack Speed & Kiting Marksman",
+      "heroId": "hero-layla",
+      "heroName": "Layla",
+      "buildType": "Attack Speed",
+      "items": [
+        "Swift Boots",
+        "Windtalker",
+        "Corrosion Scythe",
+        "Berserker's Fury",
+        "Malefic Roar",
+        "Wind of Nature"
+      ],
+      "emblem": "Marksman Emblem",
+      "talent": "Swift / Weapons Master / Weakness Finder",
+      "spell": "Sprint",
+      "explanation": "Meningkatkan frekuensi serangan dasar dan efek slow agar lebih mudah menjaga jarak (kiting) dari musuh.",
+      "situation": "Efektif melawan musuh dengan mobilitas darat yang ingin mendekat secara bertahap.",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "build-burst-eudora",
+      "title": "Ledakan Petir Instan Mid Lane",
+      "heroId": "hero-eudora",
+      "heroName": "Eudora",
+      "buildType": "Burst",
+      "items": [
+        "Arcane Boots",
+        "Genius Wand",
+        "Lightning Truncheon",
+        "Holy Crystal",
+        "Divine Glaive",
+        "Blood Wings"
+      ],
+      "emblem": "Mage Emblem",
+      "talent": "Rupture / Weapons Master / Lethal Ignition",
+      "spell": "Flicker",
+      "explanation": "Memfokuskan Magic Power dan penetrasi magic agar kombo 2-3-1 dapat menumbangkan target dalam sekejap.",
+      "situation": "Ideal saat tim membutuhkan pick-off cepat pada hero lawan yang lengah.",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "build-antiheal-rafaela",
+      "title": "Anti-Heal & Dukungan Tim",
+      "heroId": "hero-rafaela",
+      "heroName": "Rafaela",
+      "buildType": "Anti-Heal",
+      "items": [
+        "Demon Shoes",
+        "Dominance Ice",
+        "Flask of the Oasis",
+        "Enchanted Talisman",
+        "Athena's Shield",
+        "Immortality"
+      ],
+      "emblem": "Support Emblem",
+      "talent": "Agility / Pull Yourself Together / Focusing Mark",
+      "spell": "Flicker",
+      "explanation": "Menekan pemulihan HP/shield lawan melalui efek anti-heal sekaligus menjaga sustain rekan satu tim.",
+      "situation": "Wajib dipertimbangkan jika lawan memiliki hero regenerasi tinggi atau healer/shielder.",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "build-sit-tigreal",
+      "title": "Situasional Adaptif Melawan Tekanan Campuran",
+      "heroId": "hero-tigreal",
+      "heroName": "Tigreal",
+      "buildType": "Situasional",
+      "items": [
+        "Tough Boots",
+        "Antique Cuirass",
+        "Athena's Shield",
+        "Dominance Ice",
+        "Immortality",
+        "Winter Crown"
+      ],
+      "emblem": "Tank Emblem",
+      "talent": "Vitality / Tenacity / Concussive Blast",
+      "spell": "Flicker",
+      "explanation": "Susunan adaptif yang menyesuaikan pertahanan fisik, sihir, serta opsi bertahan hidup ekstra sesuai komposisi lawan.",
+      "situation": "Digunakan ketika komposisi damage musuh terbagi antara physical burst dan magic burst.",
+      "updatedAt": "2026-12-16"
+    }
+  ],
+  "emblems": [
+    {
+      "id": "emb-tank",
+      "name": "Tank Emblem",
+      "attributes": [
+        "Tambahan HP",
+        "Hybrid Defense",
+        "HP Regen"
+      ],
+      "talents": [
+        "Firmness",
+        "Vitality",
+        "Tenacity",
+        "Concussive Blast"
+      ],
+      "recommendedHeroes": [
+        "Tigreal",
+        "Baxia",
+        "Franco"
+      ],
+      "bestCombo": "Firmness + Tenacity + Concussive Blast untuk ketahanan dan tambahan damage area saat inisiasi."
+    },
+    {
+      "id": "emb-fighter",
+      "name": "Fighter Emblem",
+      "attributes": [
+        "Attack / Adaptive Attack",
+        "Spell Vamp",
+        "Defense"
+      ],
+      "talents": [
+        "Thrill",
+        "Festival of Blood",
+        "Brave Smite"
+      ],
+      "recommendedHeroes": [
+        "Balmond",
+        "Yu Zhong",
+        "Terizla"
+      ],
+      "bestCombo": "Festival of Blood + Brave Smite untuk pemulihan HP berkelanjutan saat adu mekanik di lane."
+    },
+    {
+      "id": "emb-assassin",
+      "name": "Assassin Emblem",
+      "attributes": [
+        "Adaptive Penetration",
+        "Adaptive Attack",
+        "Movement Speed"
+      ],
+      "talents": [
+        "Rupture",
+        "Master Assassin",
+        "Lethal Ignition"
+      ],
+      "recommendedHeroes": [
+        "Saber",
+        "Ling",
+        "Hayabusa"
+      ],
+      "bestCombo": "Rupture + Master Assassin + Lethal Ignition untuk memaksimalkan damage saat duel 1v1 maupun pick-off."
+    },
+    {
+      "id": "emb-mage",
+      "name": "Mage Emblem",
+      "attributes": [
+        "Magic Power",
+        "Cooldown Reduction",
+        "Magic Penetration"
+      ],
+      "talents": [
+        "Rupture",
+        "Weapons Master",
+        "Impure Rage / Lethal Ignition"
+      ],
+      "recommendedHeroes": [
+        "Eudora",
+        "Valentina",
+        "Xavier"
+      ],
+      "bestCombo": "Rupture + Weapons Master + Lethal Ignition untuk memperkuat burst skill."
+    },
+    {
+      "id": "emb-marksman",
+      "name": "Marksman Emblem",
+      "attributes": [
+        "Attack Speed",
+        "Adaptive Attack",
+        "Critical Chance / Lifesteal"
+      ],
+      "talents": [
+        "Fatal / Swift",
+        "Weapons Master",
+        "Weakness Finder"
+      ],
+      "recommendedHeroes": [
+        "Layla",
+        "Wanwan",
+        "Bruno"
+      ],
+      "bestCombo": "Weapons Master + Weakness Finder untuk menjaga jarak dan meningkatkan output serangan dasar."
+    },
+    {
+      "id": "emb-support",
+      "name": "Support Emblem",
+      "attributes": [
+        "Cooldown Reduction",
+        "Movement Speed",
+        "Healing Effect"
+      ],
+      "talents": [
+        "Agility",
+        "Pull Yourself Together",
+        "Focusing Mark"
+      ],
+      "recommendedHeroes": [
+        "Rafaela",
+        "Angela",
+        "Mathilda"
+      ],
+      "bestCombo": "Agility + Pull Yourself Together + Focusing Mark untuk rotasi cepat dan mempercepat spell/skill."
+    }
+  ],
+  "spells": [
+    {
+      "id": "spell-flicker",
+      "name": "Flicker",
+      "icon": "⚡",
+      "effect": "Berpindah singkat ke arah yang ditentukan (dapat menembus dinding tipis).",
+      "cooldownSeconds": null,
+      "suitableHeroes": [
+        "Tigreal",
+        "Eudora",
+        "Layla",
+        "Rafaela"
+      ],
+      "situationGuide": "Sangat serbaguna untuk kombo inisiasi mendadak, mengejar target, atau melarikan diri dari sergapan."
+    },
+    {
+      "id": "spell-retribution",
+      "name": "Retribution",
+      "icon": "🔥",
+      "effect": "Memberikan True Damage pada creep/monster jungle atau minion serta efek slow singkat pada hero lawan (khusus Jungler).",
+      "cooldownSeconds": null,
+      "suitableHeroes": [
+        "Saber",
+        "Balmond",
+        "Jungler"
+      ],
+      "situationGuide": "Wajib bagi Jungler untuk mempercepat clearing jungle serta mengamankan Turtle dan Lord."
+    },
+    {
+      "id": "spell-purify",
+      "name": "Purify",
+      "icon": "🛡️",
+      "effect": "Menghilangkan efek crowd control yang sedang aktif dan memberikan kebal CC singkat serta tambahan Movement Speed.",
+      "cooldownSeconds": null,
+      "suitableHeroes": [
+        "Marksman",
+        "Mage",
+        "Rafaela"
+      ],
+      "situationGuide": "Dipilih saat lawan memiliki crowd control berat atau efek suppress/stun yang mengancam posisi core."
+    },
+    {
+      "id": "spell-sprint",
+      "name": "Sprint",
+      "icon": "💨",
+      "effect": "Meningkatkan Movement Speed secara signifikan serta memberikan ketahanan terhadap efek Slow.",
+      "cooldownSeconds": null,
+      "suitableHeroes": [
+        "Layla",
+        "Fighter",
+        "Marksman"
+      ],
+      "situationGuide": "Cocok untuk kiting, rotasi cepat, atau keluar dari area tekanan lawan yang mengandalkan efek slow."
+    }
+  ],
+  "mapGuide": {
+    "lanes": [
+      {
+        "zone": "Gold Lane",
+        "primaryRole": "Marksman",
+        "focus": "Mengamankan last-hit minion untuk mempercepat gold, menjaga posisi aman dari gank, dan menghancurkan turret jalur gold."
+      },
+      {
+        "zone": "EXP Lane",
+        "primaryRole": "Fighter",
+        "focus": "Mengejar level lebih cepat, mengelola wave minion, serta membantu kontes objektif area atas/bawah sesuai posisi Turtle."
+      },
+      {
+        "zone": "Mid Lane",
+        "primaryRole": "Mage",
+        "focus": "Membersihkan wave minion tengah dengan cepat lalu berotasi membantu Gold Lane, EXP Lane, atau perebutan buff/objektif."
+      },
+      {
+        "zone": "Jungle",
+        "primaryRole": "Assassin / Fighter / Tank Jungler",
+        "focus": "Melakukan rotasi farming monster hutan, menjaga tempo level, dan melakukan gank tepat waktu ke lane yang berpotensi menang."
+      },
+      {
+        "zone": "Roaming",
+        "primaryRole": "Tank / Support",
+        "focus": "Membuka vision/semak, melindungi core, memimpin rotasi tim, dan mengatur tempo team fight."
+      }
+    ],
+    "objectives": [
+      {
+        "name": "Turtle",
+        "type": "Objektif Awal–Menengah",
+        "summary": "Memberikan tambahan gold dan shield untuk seluruh tim serta membantu membangun keunggulan tempo di fase awal permainan."
+      },
+      {
+        "name": "Lord",
+        "type": "Objektif Menengah–Akhir",
+        "summary": "Memanggil pasukan Lord untuk menekan lane musuh dan menghancurkan turret/base; pastikan kondisi tim dan vision aman sebelum memulai."
+      },
+      {
+        "name": "Buff (Red & Blue Buff)",
+        "type": "Penguatan Individu",
+        "summary": "Buff umumnya memberikan efek tambahan serangan/slow dan buff mana/pengurangan cooldown untuk mendukung kelancaran farming serta kombo skill."
+      },
+      {
+        "name": "Turret & Base",
+        "type": "Objektif Kemenangan Utama",
+        "summary": "Menghancurkan turret membuka ruang peta dan akses menuju Lord serta Base lawan sebagai syarat utama kemenangan."
+      }
+    ]
+  }
+}
