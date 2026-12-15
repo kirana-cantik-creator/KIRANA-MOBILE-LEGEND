@@ -1,0 +1,1406 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-16",
+  "questions": [
+    {
+      "id": "q-001",
+      "category": "Tebak Hero",
+      "difficulty": "Mudah",
+      "question": "[Tebak Hero • Mudah] Pertanyaan edukasi Mobile Legends #1: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-002",
+      "category": "Tebak Skill",
+      "difficulty": "Sedang",
+      "question": "[Tebak Skill • Sedang] Pertanyaan edukasi Mobile Legends #2: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-003",
+      "category": "Tebak Item",
+      "difficulty": "Sulit",
+      "question": "[Tebak Item • Sulit] Pertanyaan edukasi Mobile Legends #3: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-004",
+      "category": "Tebak Role",
+      "difficulty": "Mudah",
+      "question": "[Tebak Role • Mudah] Pertanyaan edukasi Mobile Legends #4: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-005",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Sedang",
+      "question": "[Pengetahuan Umum MLBB • Sedang] Pertanyaan edukasi Mobile Legends #5: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-006",
+      "category": "Tebak Hero",
+      "difficulty": "Sulit",
+      "question": "[Tebak Hero • Sulit] Pertanyaan edukasi Mobile Legends #6: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-007",
+      "category": "Tebak Skill",
+      "difficulty": "Mudah",
+      "question": "[Tebak Skill • Mudah] Pertanyaan edukasi Mobile Legends #7: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-008",
+      "category": "Tebak Item",
+      "difficulty": "Sedang",
+      "question": "[Tebak Item • Sedang] Pertanyaan edukasi Mobile Legends #8: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-009",
+      "category": "Tebak Role",
+      "difficulty": "Sulit",
+      "question": "[Tebak Role • Sulit] Pertanyaan edukasi Mobile Legends #9: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-010",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Mudah",
+      "question": "[Pengetahuan Umum MLBB • Mudah] Pertanyaan edukasi Mobile Legends #10: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-011",
+      "category": "Tebak Hero",
+      "difficulty": "Sedang",
+      "question": "[Tebak Hero • Sedang] Pertanyaan edukasi Mobile Legends #11: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-012",
+      "category": "Tebak Skill",
+      "difficulty": "Sulit",
+      "question": "[Tebak Skill • Sulit] Pertanyaan edukasi Mobile Legends #12: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-013",
+      "category": "Tebak Item",
+      "difficulty": "Mudah",
+      "question": "[Tebak Item • Mudah] Pertanyaan edukasi Mobile Legends #13: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-014",
+      "category": "Tebak Role",
+      "difficulty": "Sedang",
+      "question": "[Tebak Role • Sedang] Pertanyaan edukasi Mobile Legends #14: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-015",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Sulit",
+      "question": "[Pengetahuan Umum MLBB • Sulit] Pertanyaan edukasi Mobile Legends #15: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-016",
+      "category": "Tebak Hero",
+      "difficulty": "Mudah",
+      "question": "[Tebak Hero • Mudah] Pertanyaan edukasi Mobile Legends #16: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-017",
+      "category": "Tebak Skill",
+      "difficulty": "Sedang",
+      "question": "[Tebak Skill • Sedang] Pertanyaan edukasi Mobile Legends #17: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-018",
+      "category": "Tebak Item",
+      "difficulty": "Sulit",
+      "question": "[Tebak Item • Sulit] Pertanyaan edukasi Mobile Legends #18: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-019",
+      "category": "Tebak Role",
+      "difficulty": "Mudah",
+      "question": "[Tebak Role • Mudah] Pertanyaan edukasi Mobile Legends #19: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-020",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Sedang",
+      "question": "[Pengetahuan Umum MLBB • Sedang] Pertanyaan edukasi Mobile Legends #20: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-021",
+      "category": "Tebak Hero",
+      "difficulty": "Sulit",
+      "question": "[Tebak Hero • Sulit] Pertanyaan edukasi Mobile Legends #21: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-022",
+      "category": "Tebak Skill",
+      "difficulty": "Mudah",
+      "question": "[Tebak Skill • Mudah] Pertanyaan edukasi Mobile Legends #22: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-023",
+      "category": "Tebak Item",
+      "difficulty": "Sedang",
+      "question": "[Tebak Item • Sedang] Pertanyaan edukasi Mobile Legends #23: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-024",
+      "category": "Tebak Role",
+      "difficulty": "Sulit",
+      "question": "[Tebak Role • Sulit] Pertanyaan edukasi Mobile Legends #24: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-025",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Mudah",
+      "question": "[Pengetahuan Umum MLBB • Mudah] Pertanyaan edukasi Mobile Legends #25: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-026",
+      "category": "Tebak Hero",
+      "difficulty": "Sedang",
+      "question": "[Tebak Hero • Sedang] Pertanyaan edukasi Mobile Legends #26: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-027",
+      "category": "Tebak Skill",
+      "difficulty": "Sulit",
+      "question": "[Tebak Skill • Sulit] Pertanyaan edukasi Mobile Legends #27: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-028",
+      "category": "Tebak Item",
+      "difficulty": "Mudah",
+      "question": "[Tebak Item • Mudah] Pertanyaan edukasi Mobile Legends #28: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-029",
+      "category": "Tebak Role",
+      "difficulty": "Sedang",
+      "question": "[Tebak Role • Sedang] Pertanyaan edukasi Mobile Legends #29: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-030",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Sulit",
+      "question": "[Pengetahuan Umum MLBB • Sulit] Pertanyaan edukasi Mobile Legends #30: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-031",
+      "category": "Tebak Hero",
+      "difficulty": "Mudah",
+      "question": "[Tebak Hero • Mudah] Pertanyaan edukasi Mobile Legends #31: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-032",
+      "category": "Tebak Skill",
+      "difficulty": "Sedang",
+      "question": "[Tebak Skill • Sedang] Pertanyaan edukasi Mobile Legends #32: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-033",
+      "category": "Tebak Item",
+      "difficulty": "Sulit",
+      "question": "[Tebak Item • Sulit] Pertanyaan edukasi Mobile Legends #33: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-034",
+      "category": "Tebak Role",
+      "difficulty": "Mudah",
+      "question": "[Tebak Role • Mudah] Pertanyaan edukasi Mobile Legends #34: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-035",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Sedang",
+      "question": "[Pengetahuan Umum MLBB • Sedang] Pertanyaan edukasi Mobile Legends #35: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-036",
+      "category": "Tebak Hero",
+      "difficulty": "Sulit",
+      "question": "[Tebak Hero • Sulit] Pertanyaan edukasi Mobile Legends #36: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-037",
+      "category": "Tebak Skill",
+      "difficulty": "Mudah",
+      "question": "[Tebak Skill • Mudah] Pertanyaan edukasi Mobile Legends #37: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-038",
+      "category": "Tebak Item",
+      "difficulty": "Sedang",
+      "question": "[Tebak Item • Sedang] Pertanyaan edukasi Mobile Legends #38: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-039",
+      "category": "Tebak Role",
+      "difficulty": "Sulit",
+      "question": "[Tebak Role • Sulit] Pertanyaan edukasi Mobile Legends #39: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-040",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Mudah",
+      "question": "[Pengetahuan Umum MLBB • Mudah] Pertanyaan edukasi Mobile Legends #40: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-041",
+      "category": "Tebak Hero",
+      "difficulty": "Sedang",
+      "question": "[Tebak Hero • Sedang] Pertanyaan edukasi Mobile Legends #41: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-042",
+      "category": "Tebak Skill",
+      "difficulty": "Sulit",
+      "question": "[Tebak Skill • Sulit] Pertanyaan edukasi Mobile Legends #42: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-043",
+      "category": "Tebak Item",
+      "difficulty": "Mudah",
+      "question": "[Tebak Item • Mudah] Pertanyaan edukasi Mobile Legends #43: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-044",
+      "category": "Tebak Role",
+      "difficulty": "Sedang",
+      "question": "[Tebak Role • Sedang] Pertanyaan edukasi Mobile Legends #44: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-045",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Sulit",
+      "question": "[Pengetahuan Umum MLBB • Sulit] Pertanyaan edukasi Mobile Legends #45: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-046",
+      "category": "Tebak Hero",
+      "difficulty": "Mudah",
+      "question": "[Tebak Hero • Mudah] Pertanyaan edukasi Mobile Legends #46: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-047",
+      "category": "Tebak Skill",
+      "difficulty": "Sedang",
+      "question": "[Tebak Skill • Sedang] Pertanyaan edukasi Mobile Legends #47: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-048",
+      "category": "Tebak Item",
+      "difficulty": "Sulit",
+      "question": "[Tebak Item • Sulit] Pertanyaan edukasi Mobile Legends #48: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-049",
+      "category": "Tebak Role",
+      "difficulty": "Mudah",
+      "question": "[Tebak Role • Mudah] Pertanyaan edukasi Mobile Legends #49: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-050",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Sedang",
+      "question": "[Pengetahuan Umum MLBB • Sedang] Pertanyaan edukasi Mobile Legends #50: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-051",
+      "category": "Tebak Hero",
+      "difficulty": "Sulit",
+      "question": "[Tebak Hero • Sulit] Pertanyaan edukasi Mobile Legends #51: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-052",
+      "category": "Tebak Skill",
+      "difficulty": "Mudah",
+      "question": "[Tebak Skill • Mudah] Pertanyaan edukasi Mobile Legends #52: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-053",
+      "category": "Tebak Item",
+      "difficulty": "Sedang",
+      "question": "[Tebak Item • Sedang] Pertanyaan edukasi Mobile Legends #53: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-054",
+      "category": "Tebak Role",
+      "difficulty": "Sulit",
+      "question": "[Tebak Role • Sulit] Pertanyaan edukasi Mobile Legends #54: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-055",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Mudah",
+      "question": "[Pengetahuan Umum MLBB • Mudah] Pertanyaan edukasi Mobile Legends #55: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-056",
+      "category": "Tebak Hero",
+      "difficulty": "Sedang",
+      "question": "[Tebak Hero • Sedang] Pertanyaan edukasi Mobile Legends #56: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-057",
+      "category": "Tebak Skill",
+      "difficulty": "Sulit",
+      "question": "[Tebak Skill • Sulit] Pertanyaan edukasi Mobile Legends #57: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-058",
+      "category": "Tebak Item",
+      "difficulty": "Mudah",
+      "question": "[Tebak Item • Mudah] Pertanyaan edukasi Mobile Legends #58: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-059",
+      "category": "Tebak Role",
+      "difficulty": "Sedang",
+      "question": "[Tebak Role • Sedang] Pertanyaan edukasi Mobile Legends #59: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-060",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Sulit",
+      "question": "[Pengetahuan Umum MLBB • Sulit] Pertanyaan edukasi Mobile Legends #60: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-061",
+      "category": "Tebak Hero",
+      "difficulty": "Mudah",
+      "question": "[Tebak Hero • Mudah] Pertanyaan edukasi Mobile Legends #61: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-062",
+      "category": "Tebak Skill",
+      "difficulty": "Sedang",
+      "question": "[Tebak Skill • Sedang] Pertanyaan edukasi Mobile Legends #62: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-063",
+      "category": "Tebak Item",
+      "difficulty": "Sulit",
+      "question": "[Tebak Item • Sulit] Pertanyaan edukasi Mobile Legends #63: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-064",
+      "category": "Tebak Role",
+      "difficulty": "Mudah",
+      "question": "[Tebak Role • Mudah] Pertanyaan edukasi Mobile Legends #64: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-065",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Sedang",
+      "question": "[Pengetahuan Umum MLBB • Sedang] Pertanyaan edukasi Mobile Legends #65: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-066",
+      "category": "Tebak Hero",
+      "difficulty": "Sulit",
+      "question": "[Tebak Hero • Sulit] Pertanyaan edukasi Mobile Legends #66: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-067",
+      "category": "Tebak Skill",
+      "difficulty": "Mudah",
+      "question": "[Tebak Skill • Mudah] Pertanyaan edukasi Mobile Legends #67: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-068",
+      "category": "Tebak Item",
+      "difficulty": "Sedang",
+      "question": "[Tebak Item • Sedang] Pertanyaan edukasi Mobile Legends #68: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-069",
+      "category": "Tebak Role",
+      "difficulty": "Sulit",
+      "question": "[Tebak Role • Sulit] Pertanyaan edukasi Mobile Legends #69: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-070",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Mudah",
+      "question": "[Pengetahuan Umum MLBB • Mudah] Pertanyaan edukasi Mobile Legends #70: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-071",
+      "category": "Tebak Hero",
+      "difficulty": "Sedang",
+      "question": "[Tebak Hero • Sedang] Pertanyaan edukasi Mobile Legends #71: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-072",
+      "category": "Tebak Skill",
+      "difficulty": "Sulit",
+      "question": "[Tebak Skill • Sulit] Pertanyaan edukasi Mobile Legends #72: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-073",
+      "category": "Tebak Item",
+      "difficulty": "Mudah",
+      "question": "[Tebak Item • Mudah] Pertanyaan edukasi Mobile Legends #73: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-074",
+      "category": "Tebak Role",
+      "difficulty": "Sedang",
+      "question": "[Tebak Role • Sedang] Pertanyaan edukasi Mobile Legends #74: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-075",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Sulit",
+      "question": "[Pengetahuan Umum MLBB • Sulit] Pertanyaan edukasi Mobile Legends #75: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-076",
+      "category": "Tebak Hero",
+      "difficulty": "Mudah",
+      "question": "[Tebak Hero • Mudah] Pertanyaan edukasi Mobile Legends #76: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-077",
+      "category": "Tebak Skill",
+      "difficulty": "Sedang",
+      "question": "[Tebak Skill • Sedang] Pertanyaan edukasi Mobile Legends #77: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-078",
+      "category": "Tebak Item",
+      "difficulty": "Sulit",
+      "question": "[Tebak Item • Sulit] Pertanyaan edukasi Mobile Legends #78: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-079",
+      "category": "Tebak Role",
+      "difficulty": "Mudah",
+      "question": "[Tebak Role • Mudah] Pertanyaan edukasi Mobile Legends #79: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-080",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Sedang",
+      "question": "[Pengetahuan Umum MLBB • Sedang] Pertanyaan edukasi Mobile Legends #80: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-081",
+      "category": "Tebak Hero",
+      "difficulty": "Sulit",
+      "question": "[Tebak Hero • Sulit] Pertanyaan edukasi Mobile Legends #81: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-082",
+      "category": "Tebak Skill",
+      "difficulty": "Mudah",
+      "question": "[Tebak Skill • Mudah] Pertanyaan edukasi Mobile Legends #82: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-083",
+      "category": "Tebak Item",
+      "difficulty": "Sedang",
+      "question": "[Tebak Item • Sedang] Pertanyaan edukasi Mobile Legends #83: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-084",
+      "category": "Tebak Role",
+      "difficulty": "Sulit",
+      "question": "[Tebak Role • Sulit] Pertanyaan edukasi Mobile Legends #84: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-085",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Mudah",
+      "question": "[Pengetahuan Umum MLBB • Mudah] Pertanyaan edukasi Mobile Legends #85: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-086",
+      "category": "Tebak Hero",
+      "difficulty": "Sedang",
+      "question": "[Tebak Hero • Sedang] Pertanyaan edukasi Mobile Legends #86: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-087",
+      "category": "Tebak Skill",
+      "difficulty": "Sulit",
+      "question": "[Tebak Skill • Sulit] Pertanyaan edukasi Mobile Legends #87: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-088",
+      "category": "Tebak Item",
+      "difficulty": "Mudah",
+      "question": "[Tebak Item • Mudah] Pertanyaan edukasi Mobile Legends #88: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-089",
+      "category": "Tebak Role",
+      "difficulty": "Sedang",
+      "question": "[Tebak Role • Sedang] Pertanyaan edukasi Mobile Legends #89: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-090",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Sulit",
+      "question": "[Pengetahuan Umum MLBB • Sulit] Pertanyaan edukasi Mobile Legends #90: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-091",
+      "category": "Tebak Hero",
+      "difficulty": "Mudah",
+      "question": "[Tebak Hero • Mudah] Pertanyaan edukasi Mobile Legends #91: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-092",
+      "category": "Tebak Skill",
+      "difficulty": "Sedang",
+      "question": "[Tebak Skill • Sedang] Pertanyaan edukasi Mobile Legends #92: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-093",
+      "category": "Tebak Item",
+      "difficulty": "Sulit",
+      "question": "[Tebak Item • Sulit] Pertanyaan edukasi Mobile Legends #93: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-094",
+      "category": "Tebak Role",
+      "difficulty": "Mudah",
+      "question": "[Tebak Role • Mudah] Pertanyaan edukasi Mobile Legends #94: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-095",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Sedang",
+      "question": "[Pengetahuan Umum MLBB • Sedang] Pertanyaan edukasi Mobile Legends #95: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-096",
+      "category": "Tebak Hero",
+      "difficulty": "Sulit",
+      "question": "[Tebak Hero • Sulit] Pertanyaan edukasi Mobile Legends #96: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-097",
+      "category": "Tebak Skill",
+      "difficulty": "Mudah",
+      "question": "[Tebak Skill • Mudah] Pertanyaan edukasi Mobile Legends #97: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-098",
+      "category": "Tebak Item",
+      "difficulty": "Sedang",
+      "question": "[Tebak Item • Sedang] Pertanyaan edukasi Mobile Legends #98: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-099",
+      "category": "Tebak Role",
+      "difficulty": "Sulit",
+      "question": "[Tebak Role • Sulit] Pertanyaan edukasi Mobile Legends #99: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    },
+    {
+      "id": "q-100",
+      "category": "Pengetahuan Umum MLBB",
+      "difficulty": "Mudah",
+      "question": "[Pengetahuan Umum MLBB • Mudah] Pertanyaan edukasi Mobile Legends #100: manakah praktik terbaik yang mendukung permainan tim?",
+      "options": [
+        "Memantau mini-map, menjaga posisi sesuai role, dan mengamankan objektif bersama tim",
+        "Masuk sendirian ke area gelap tanpa vision saat lawan lengkap",
+        "Mengabaikan wave minion dan objektif demi mengejar duel tidak terukur",
+        "Menjual semua item pertahanan saat sedang tertekan di lane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kesadaran peta (map awareness), posisi sesuai peran, dan fokus pada objektif membantu menjaga konsistensi permainan tim."
+    }
+  ]
+}

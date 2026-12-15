@@ -1,0 +1,634 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-16",
+  "sourceNote": "Informasi rank, patch, esports, dan kamus disusun sesuai mekanik umum MLBB dan catatan pembaruan internal aplikasi (2026-12-16). Jadwal, hasil pertandingan, atau roster turnamen spesifik wajib diperbarui dari kanal resmi sebelum dipublikasikan sebagai data pertandingan langsung.",
+  "ranks": [
+    {
+      "id": "rank-warrior",
+      "name": "Warrior",
+      "tierOrder": 1,
+      "summary": "Tingkatan rank awal untuk memperkenalkan dasar permainan, peran role, serta aturan dasar ranked.",
+      "progressionNote": "Menggunakan sistem bintang per divisi sesuai aturan musim yang berlaku."
+    },
+    {
+      "id": "rank-elite",
+      "name": "Elite",
+      "tierOrder": 2,
+      "summary": "Tingkatan lanjutan awal tempat pemain mulai mengenal komposisi lane dan objektif dasar.",
+      "progressionNote": "Kenaikan divisi mengikuti perolehan bintang pada ranked match."
+    },
+    {
+      "id": "rank-master",
+      "name": "Master",
+      "tierOrder": 3,
+      "summary": "Tingkatan menengah awal yang mulai menuntut pemahaman fungsi item dan kerja sama tim sederhana.",
+      "progressionNote": "Kenaikan divisi mengikuti perolehan bintang pada ranked match."
+    },
+    {
+      "id": "rank-grandmaster",
+      "name": "Grandmaster",
+      "tierOrder": 4,
+      "summary": "Tingkatan menengah dengan variasi komposisi hero yang lebih beragam dan persaingan tempo lebih cepat.",
+      "progressionNote": "Kenaikan divisi mengikuti perolehan bintang pada ranked match."
+    },
+    {
+      "id": "rank-epic",
+      "name": "Epic",
+      "tierOrder": 5,
+      "summary": "Fase peralihan menuju permainan kompetitif terstruktur dengan sistem Draft Pick dan ban hero.",
+      "progressionNote": "Pemahaman counter-pick dan rotasi tim mulai sangat berpengaruh."
+    },
+    {
+      "id": "rank-legend",
+      "name": "Legend",
+      "tierOrder": 6,
+      "summary": "Tingkatan tinggi sebelum Mythic dengan ritme permainan cepat dan koordinasi objektif yang lebih ketat.",
+      "progressionNote": "Kenaikan divisi mengikuti perolehan bintang pada ranked match."
+    },
+    {
+      "id": "rank-mythic",
+      "name": "Mythic & Tingkatan Mythic",
+      "tierOrder": 7,
+      "summary": "Tingkatan kompetitif puncak yang terbagi ke dalam beberapa sub-tingkatan sesuai sistem musim yang berlaku (seperti Mythic, Mythical Honor, Mythical Glory, dan Mythical Immortal pada sistem musim terkait).",
+      "progressionNote": "Detail poin/bintang dan syarat sub-tingkatan mengikuti aturan resmi musim yang sedang berjalan."
+    }
+  ],
+  "patches": [
+    {
+      "id": "patch-kml-1-0-0",
+      "version": "v1.0.0 (Fondasi KML)",
+      "title": "Inisialisasi Ensiklopedia & Struktur Data MLBB",
+      "releaseDate": "2026-12-16",
+      "summary": "Menyiapkan fondasi aplikasi KIRANA MOBILE LEGEND, penyimpanan lokal/online, database hero, perlengkapan, strategi, serta informasi game.",
+      "heroChanges": [
+        "Menyusun profil mekanik dasar hero perintis (Tigreal, Balmond, Saber, Eudora, Layla, Rafaela) dan format entri bertahap."
+      ],
+      "itemAdjustments": [
+        "Mengelompokkan katalog item ke dalam 6 kategori standar (Attack, Magic, Defense, Movement, Jungle, Roaming)."
+      ],
+      "gameplayChanges": [
+        "Menyediakan panduan dasar Gold Lane, EXP Lane, Mid Lane, Jungle, Roaming, Turtle, Lord, Buff, dan Turret/Base."
+      ],
+      "officialSource": "Catatan Rilis Internal KIRANA MOBILE LEGEND (2026-12-16)"
+    }
+  ],
+  "esports": {
+    "circuits": [
+      {
+        "id": "esp-mpl",
+        "name": "MPL (Mobile Legends: Bang Bang Professional League)",
+        "scope": "Liga profesional regional (seperti MPL Indonesia, MPL Malaysia, MPL Philippines, dll.)",
+        "statusNote": "Jadwal, klasemen, hasil pertandingan, dan daftar roster tim musim berjalan perlu diperbarui dari situs/kanal resmi MPL agar tidak terjadi kekeliruan data."
+      },
+      {
+        "id": "esp-m-series",
+        "name": "M-Series (M World Championship)",
+        "scope": "Kejuaraan dunia tahunan resmi Mobile Legends: Bang Bang",
+        "statusNote": "Informasi bagan, hasil laga, dan roster tim peserta mengikuti pengumuman resmi penyelenggara turnamen."
+      },
+      {
+        "id": "esp-msc",
+        "name": "MSC (Mid Season Cup)",
+        "scope": "Turnamen internasional pertengahan musim resmi Mobile Legends: Bang Bang",
+        "statusNote": "Jadwal pertandingan, klasemen grup/knockout, dan daftar pemain diperbarui sesuai data resmi turnamen."
+      },
+      {
+        "id": "esp-intl",
+        "name": "Turnamen Internasional Lainnya",
+        "scope": "Kejuaraan undangan, regional, atau multi-cabang resmi terkait",
+        "statusNote": "Catatan tim, pemain, jadwal, hasil pertandingan, dan klasemen dapat ditambahkan melalui pembaruan data terverifikasi."
+      }
+    ],
+    "teams": [],
+    "players": [],
+    "matches": [],
+    "standings": []
+  },
+  "dictionary": [
+    {
+      "term": "META",
+      "meaning": "Most Effective Tactics Available — strategi, hero, atau komposisi yang paling efektif digunakan pada kondisi patch/permainan saat ini.",
+      "example": "Hero dengan crowd control area sering masuk META saat perebutan objektif tim."
+    },
+    {
+      "term": "DPS",
+      "meaning": "Damage Per Second — jumlah kerusakan yang dapat dihasilkan dalam setiap detik serangan berkelanjutan.",
+      "example": "Marksman dengan item Attack Speed dan Critical tinggi memiliki DPS besar di late game."
+    },
+    {
+      "term": "CC (Crowd Control)",
+      "meaning": "Efek pengendalian gerakan lawan seperti Stun, Knockup, Slow, Freeze, Suppress, atau Taunt.",
+      "example": "Kombo skill Tigreal memberikan efek CC area yang menghentikan pergerakan lawan."
+    },
+    {
+      "term": "Burst",
+      "meaning": "Ledakan damage dalam waktu sangat singkat melalui rangkaian skill atau serangan terfokus.",
+      "example": "Eudora mengandalkan burst magic untuk menjatuhkan target tipis dalam sekejap."
+    },
+    {
+      "term": "Ganking",
+      "meaning": "Serangan mendadak ke suatu lane dengan melibatkan pemain dari lane lain atau Jungler untuk menciptakan keunggulan jumlah.",
+      "example": "Jungler dan Roamer melakukan ganking ke Gold Lane saat lawan terlalu maju."
+    },
+    {
+      "term": "Farming",
+      "meaning": "Mengumpulkan Gold dan EXP secara konsisten melalui minion lane maupun monster jungle.",
+      "example": "Farming yang rapi sejak awal membantu core mencapai item inti lebih cepat."
+    },
+    {
+      "term": "Zoning",
+      "meaning": "Menguasai ruang/area tertentu agar lawan takut mendekat, mengambil minion, atau berebut objektif.",
+      "example": "Tank melakukan zoning di area semak sekitar Lord sebelum tim memulai serangan."
+    },
+    {
+      "term": "Roaming",
+      "meaning": "Pergerakan aktif berpindah antar lane dan area peta untuk memberi vision, membantu lane, atau membuka war.",
+      "example": "Roamer melakukan roaming ke Mid Lane setelah membantu mengamankan wave awal."
+    },
+    {
+      "term": "Buff",
+      "meaning": "Peningkatan status sementara pada hero (dari monster jungle tertentu, skill, atau efek lingkungan).",
+      "example": "Jungler mengamankan Buff sebelum melakukan rotasi gank pertama."
+    },
+    {
+      "term": "Nerf",
+      "meaning": "Penurunan kekuatan statistik, damage, durasi efek, atau peningkatan cooldown pada hero/item/mekanik di patch.",
+      "example": "Skill tertentu terkena nerf sehingga damage di fase awal menjadi lebih kecil."
+    },
+    {
+      "term": "Snowball",
+      "meaning": "Keunggulan kecil di awal pertandingan yang terus membesar menjadi dominasi penuh akibat objektif dan eliminasi berkelanjutan.",
+      "example": "Tim berhasil melakukan snowball setelah memenangkan dua kontes Turtle beruntun."
+    },
+    {
+      "term": "Team Fight",
+      "meaning": "Pertarungan terbuka yang melibatkan sebagian besar atau seluruh anggota kedua tim.",
+      "example": "Atur posisi sebelum team fight di area Lord agar damage dealer tidak mudah dijangkau."
+    },
+    {
+      "term": "EXP Lane",
+      "meaning": "Jalur samping yang dirancang untuk mempercepat perolehan EXP, umumnya ditempati Fighter.",
+      "example": "EXP Laner fokus mencapai level 4 lebih cepat demi kesiapan kontes objektif."
+    },
+    {
+      "term": "Gold Lane",
+      "meaning": "Jalur samping dengan perolehan Gold tambahan dari minion tertentu, umumnya ditempati Marksman.",
+      "example": "Gold Laner perlu menjaga posisi aman agar tidak mudah di-gank di early game."
+    },
+    {
+      "term": "Mid Lane",
+      "meaning": "Jalur tengah peta yang menjadi poros rotasi cepat ke lane atas maupun bawah.",
+      "example": "Mid Laner membersihkan wave tengah lalu berotasi membantu pertempuran kecil."
+    },
+    {
+      "term": "Jungler",
+      "meaning": "Peran yang memfokuskan diri pada monster hutan dan objektif netral menggunakan spell Retribution.",
+      "example": "Jungler mengincar Turtle saat kondisi lane sekitar sedang menguntungkan."
+    },
+    {
+      "term": "Roamer",
+      "meaning": "Peran pendukung/inisator yang bergerak bebas membantu tim tanpa terikat satu lane tetap.",
+      "example": "Roamer membuka vision semak sebelum tim memasuki area sungai."
+    },
+    {
+      "term": "Turtle",
+      "meaning": "Objektif monster netral besar di fase awal hingga menengah yang memberi keuntungan tim.",
+      "example": "Tim mengamankan Turtle pertama untuk menambah shield dan gold tim."
+    },
+    {
+      "term": "Lord",
+      "meaning": "Objektif monster netral kuat di fase menengah-akhir yang akan membantu menekan lane lawan setelah dikalahkan.",
+      "example": "Pastikan lawan kalah jumlah atau terpantau posisinya sebelum mengambil Lord."
+    },
+    {
+      "term": "Turret",
+      "meaning": "Menara pertahanan di setiap lane yang menyerang hero lawan jika tidak ada minion di jangkauannya.",
+      "example": "Jangan menyelam masuk ke dalam Turret lawan tanpa minion dan dukungan tim."
+    },
+    {
+      "term": "Base",
+      "meaning": "Markas utama di masing-masing sisi peta yang harus dihancurkan untuk memenangkan pertandingan.",
+      "example": "Setelah menembus inhibitor turret, tim langsung mengarah ke Base lawan."
+    },
+    {
+      "term": "Last Hit",
+      "meaning": "Serangan terakhir yang memastikan eliminasi minion, creep, turret, atau objektif untuk mendapatkan hadiah penuh.",
+      "example": "Latihan last hit sangat penting bagi Gold Laner agar tidak kehilangan gold."
+    },
+    {
+      "term": "Wave Clear",
+      "meaning": "Kecepatan membersihkan satu gelombang minion lane.",
+      "example": "Wave clear yang cepat memberi waktu luang untuk berotasi ke lane lain."
+    },
+    {
+      "term": "Freeze Lane",
+      "meaning": "Menahan gelombang minion agar bertempur di area aman dekat turret sendiri sehingga lawan sulit farming.",
+      "example": "Freeze lane efektif dilakukan saat unggul di Gold Lane atau EXP Lane."
+    },
+    {
+      "term": "Push",
+      "meaning": "Mendorong gelombang minion maju ke arah turret atau base lawan untuk menghancurkan pertahanan.",
+      "example": "Lakukan push di lane yang kosong saat lawan sibuk di sisi peta lain."
+    },
+    {
+      "term": "Split Push",
+      "meaning": "Strategi menekan lane terpisah sendirian saat tim lawan terfokus di area lain.",
+      "example": "Split push memerlukan kewaspadaan mini-map agar tidak mudah terperangkap."
+    },
+    {
+      "term": "Kiting",
+      "meaning": "Menyerang musuh sambil terus bergerak mundur/menjaga jarak agar sulit terkena balasan.",
+      "example": "Kiting dengan serangan dasar dan efek slow menyulitkan hero jarak dekat."
+    },
+    {
+      "term": "Positioning",
+      "meaning": "Penempatan posisi hero di peta atau saat pertempuran sesuai peran dan tingkat kerentanan.",
+      "example": "Positioning yang baik menjaga Marksman tetap hidup hingga akhir team fight."
+    },
+    {
+      "term": "Vision",
+      "meaning": "Jangkauan pandangan tim terhadap pergerakan lawan di peta maupun di dalam semak.",
+      "example": "Kurangnya vision membuat tim mudah terkena sergapan mendadak di sungai."
+    },
+    {
+      "term": "Bush / Semak",
+      "meaning": "Area rerumputan di peta yang dapat menyembunyikan posisi hero dari pandangan luar.",
+      "example": "Periksa semak dengan skill sebelum melewatinya sendirian."
+    },
+    {
+      "term": "Inisiasi",
+      "meaning": "Tindakan memulai pertempuran atau membuka peluang serangan pertama bagi tim.",
+      "example": "Inisiasi yang tepat membuat lawan tidak sempat menyusun formasi."
+    },
+    {
+      "term": "Follow-Up",
+      "meaning": "Tindakan lanjutan rekan satu tim setelah inisiasi atau CC berhasil mengenai lawan.",
+      "example": "Follow-up cepat menentukan keberhasilan kombo inisiasi tim."
+    },
+    {
+      "term": "Pick-Off",
+      "meaning": "Mengeliminasi satu hero lawan yang terpisah atau salah posisi sebelum team fight besar terjadi.",
+      "example": "Pick-off terhadap core lawan membuat team fight berikutnya menjadi 5v4."
+    },
+    {
+      "term": "Dive / Tower Dive",
+      "meaning": "Menyerang lawan yang berlindung di bawah turret mereka sendiri.",
+      "example": "Tower dive membutuhkan perhitungan damage dan pergantian target agar tidak tumbang sia-sia."
+    },
+    {
+      "term": "Bait",
+      "meaning": "Memancing lawan agar terpancing menyerang ke posisi yang sudah disiapkan untuk serangan balik.",
+      "example": "Pemain dengan HP rendah kadang dijadikan bait untuk memancing lawan maju."
+    },
+    {
+      "term": "Counter",
+      "meaning": "Hero, item, atau strategi yang unggul dalam menghadapi mekanik atau kelemahan lawan tertentu.",
+      "example": "Item anti-heal menjadi counter bagi hero dengan pemulihan HP tinggi."
+    },
+    {
+      "term": "Counter-Pick",
+      "meaning": "Memilih hero saat draft pick yang secara mekanik menyulitkan hero yang sudah dipilih lawan.",
+      "example": "Counter-pick dilakukan setelah melihat susunan role dan hero musuh."
+    },
+    {
+      "term": "Draft Pick",
+      "meaning": "Proses pelarangan (ban) dan pemilihan hero secara bergantian sebelum pertandingan dimulai.",
+      "example": "Komunikasi saat draft pick membantu menyeimbangkan damage fisik dan magic."
+    },
+    {
+      "term": "Ban",
+      "meaning": "Menghilangkan akses pemilihan hero tertentu pada sesi draft pick.",
+      "example": "Tim melakukan ban pada hero yang sangat merepotkan strategi tim."
+    },
+    {
+      "term": "First Pick",
+      "meaning": "Kesempatan memilih hero pertama pada sesi draft pick.",
+      "example": "First pick sering dimanfaatkan untuk mengamankan hero prioritas yang tersedia."
+    },
+    {
+      "term": "Early Game",
+      "meaning": "Fase awal pertandingan yang berfokus pada leveling, lane control, dan objektif awal.",
+      "example": "Pada early game, perhatikan pergerakan Jungler dan Roamer di area sungai."
+    },
+    {
+      "term": "Mid Game",
+      "meaning": "Fase pertengahan saat item awal mulai jadi, turret luar mulai tertekan, dan perebutan objektif makin sering.",
+      "example": "Mid game menjadi momen penting untuk menyatukan rotasi tim."
+    },
+    {
+      "term": "Late Game",
+      "meaning": "Fase akhir pertandingan dengan level maksimal, item hampir/sudah lengkap, dan respawn time yang panjang.",
+      "example": "Di late game, satu team fight yang dimenangkan bisa langsung mengakhiri permainan."
+    },
+    {
+      "term": "Scaling",
+      "meaning": "Kemampuan hero menjadi semakin kuat seiring bertambahnya level, item, atau stack.",
+      "example": "Hero late-game scaling membutuhkan waktu farming sebelum mencapai potensi puncak."
+    },
+    {
+      "term": "Sustain",
+      "meaning": "Kemampuan bertahan hidup lama dalam pertempuran melalui heal, shield, lifesteal, spell vamp, atau defense.",
+      "example": "Hero dengan sustain tinggi mampu bertahan lebih lama di garis depan."
+    },
+    {
+      "term": "Lifesteal",
+      "meaning": "Pemulihan HP berdasarkan persentase damage dari Basic Attack.",
+      "example": "Lifesteal membantu Marksman memulihkan HP saat menyerang minion atau musuh."
+    },
+    {
+      "term": "Spell Vamp",
+      "meaning": "Pemulihan HP berdasarkan persentase damage yang dihasilkan oleh skill.",
+      "example": "Spell vamp sering dimanfaatkan oleh hero Fighter atau Mage tertentu."
+    },
+    {
+      "term": "Anti-Heal",
+      "meaning": "Efek atau item yang mengurangi pemulihan HP maupun shield lawan.",
+      "example": "Beli item anti-heal lebih awal jika lawan memiliki banyak efek regenerasi."
+    },
+    {
+      "term": "True Damage",
+      "meaning": "Jenis damage yang mengabaikan Physical Defense maupun Magic Defense target.",
+      "example": "True damage tetap terasa sakit meskipun lawan memakai item pertahanan tinggi."
+    },
+    {
+      "term": "Physical Damage",
+      "meaning": "Damage yang dihitung dan dikurangi oleh Physical Defense lawan.",
+      "example": "Physical defense membantu mengurangi tekanan dari serangan fisik lawan."
+    },
+    {
+      "term": "Magic Damage",
+      "meaning": "Damage yang dihitung dan dikurangi oleh Magic Defense lawan.",
+      "example": "Magic defense diperlukan saat lawan memiliki Mage atau sumber magic damage besar."
+    },
+    {
+      "term": "Penetration (PEN)",
+      "meaning": "Efek yang menembus sebagian atau persentase pertahanan fisik/magic lawan.",
+      "example": "Penetration membantu serangan tetap efektif melawan musuh ber-armor tebal."
+    },
+    {
+      "term": "Critical (Crit)",
+      "meaning": "Serangan dengan peluang acak memberikan damage berlipat (umumnya pada Basic Attack).",
+      "example": "Item critical meningkatkan potensi damage serangan dasar di fase menengah-akhir."
+    },
+    {
+      "term": "Attack Speed",
+      "meaning": "Kecepatan hero melancarkan Basic Attack dalam satuan waktu.",
+      "example": "Attack speed tinggi mempercepat pembersihan wave dan output serangan berkelanjutan."
+    },
+    {
+      "term": "Cooldown (CD)",
+      "meaning": "Waktu tunggu sebelum sebuah skill atau battle spell dapat digunakan kembali.",
+      "example": "Manfaatkan momen saat skill utama lawan sedang cooldown untuk menyerang."
+    },
+    {
+      "term": "Cooldown Reduction (CDR)",
+      "meaning": "Pengurangan waktu tunggu cooldown skill/spell sesuai efek atribut atau item.",
+      "example": "CDR memungkinkan penggunaan skill pendukung maupun serangan lebih sering."
+    },
+    {
+      "term": "Mana",
+      "meaning": "Sumber daya energi yang dipakai sebagian hero untuk mengaktifkan skill.",
+      "example": "Kelola penggunaan skill agar mana tidak habis saat perebutan objektif."
+    },
+    {
+      "term": "Energy",
+      "meaning": "Sumber daya alternatif selain mana yang dimiliki hero tertentu untuk menggunakan skill.",
+      "example": "Hero berbasis energy perlu memperhatikan pemulihan energy sebelum menyerang."
+    },
+    {
+      "term": "Stun",
+      "meaning": "Efek CC yang membuat target tidak dapat bergerak, menyerang, maupun menggunakan skill sementara.",
+      "example": "Efek stun memudahkan tim mengunci pergerakan target prioritas."
+    },
+    {
+      "term": "Knockup / Airborne",
+      "meaning": "Efek CC yang melontarkan target ke udara sehingga tidak bisa beraksi sementara.",
+      "example": "Airborne sering digunakan untuk memutus kombo atau membuka ruang serangan."
+    },
+    {
+      "term": "Slow",
+      "meaning": "Efek penurunan Movement Speed target selama durasi tertentu.",
+      "example": "Efek slow membantu mengejar lawan atau memperlambat serbuan mereka."
+    },
+    {
+      "term": "Suppress",
+      "meaning": "Efek kontrol khusus yang menghentikan aksi target dan sulit dihilangkan dengan cara biasa.",
+      "example": "Perhatikan posisi saat menghadapi hero dengan efek suppress."
+    },
+    {
+      "term": "Taunt",
+      "meaning": "Efek yang memaksa target bergerak atau menyerang ke arah sumber taunt.",
+      "example": "Taunt dapat mengalihkan fokus serangan lawan dari rekan satu tim."
+    },
+    {
+      "term": "Blink / Dash",
+      "meaning": "Pergerakan berpindah tempat atau menerjang dalam jarak tertentu untuk masuk atau kabur.",
+      "example": "Simpan skill blink untuk menghindar saat posisi mulai terdesak."
+    },
+    {
+      "term": "Immune",
+      "meaning": "Status kebal terhadap efek tertentu (seperti damage, CC, atau target serangan) dalam durasi singkat.",
+      "example": "Timing immune yang tepat dapat menggagalkan skill burst lawan."
+    },
+    {
+      "term": "Shield",
+      "meaning": "Lapisan pelindung sementara yang menyerap damage sebelum mengurangi HP utama.",
+      "example": "Shield membantu menyerap sebagian damage saat pertukaran serangan."
+    },
+    {
+      "term": "Poke",
+      "meaning": "Menyerang lawan dari jarak aman secara berulang untuk mengurangi HP mereka sebelum war.",
+      "example": "Poke yang konsisten membuat lawan ragu maju mempertahankan lane."
+    },
+    {
+      "term": "Clear Minion",
+      "meaning": "Membersihkan barisan minion di lane secepat mungkin.",
+      "example": "Clear minion cepat sebelum objektif muncul agar lane tetap aman."
+    },
+    {
+      "term": "Objective Gaming",
+      "meaning": "Gaya bermain yang memprioritaskan turret, Turtle, Lord, dan Base dibanding sekadar mencari kill.",
+      "example": "Objective gaming membantu menutup pertandingan dengan lebih pasti."
+    },
+    {
+      "term": "Macro",
+      "meaning": "Pemahaman gambaran besar permainan seperti rotasi, kontrol peta, ekonomi gold, dan pengambilan objektif.",
+      "example": "Macro yang baik membantu tim tetap unggul meski tertinggal beberapa duel."
+    },
+    {
+      "term": "Micro",
+      "meaning": "Penguasaan teknis mekanik individu seperti ketepatan skill, combo, kiting, dan refleks.",
+      "example": "Latihan micro membantu memaksimalkan potensi kombo hero yang dimainkan."
+    },
+    {
+      "term": "Rotation / Rotasi",
+      "meaning": "Perpindahan posisi pemain antar area peta mengikuti kebutuhan lane atau objektif.",
+      "example": "Rotasi tepat waktu membuat tim unggul jumlah saat kontes Turtle."
+    },
+    {
+      "term": "Retreat / Mundur",
+      "meaning": "Keputusan menarik diri dari area berbahaya atau pertempuran yang tidak menguntungkan.",
+      "example": "Segera retreat saat melihat beberapa lawan menghilang dari mini-map."
+    },
+    {
+      "term": "Regroup / Kumpul",
+      "meaning": "Berkumpul kembali bersama tim sebelum mengambil keputusan atau memulai war.",
+      "example": "Regroup dulu sebelum menembus high ground lawan."
+    },
+    {
+      "term": "High Ground",
+      "meaning": "Area pertahanan terakhir di sekitar base beserta turret lapis akhir.",
+      "example": "Bertahan di high ground memerlukan kesabaran dan pembersihan wave yang rapi."
+    },
+    {
+      "term": "Wave Management",
+      "meaning": "Pengaturan laju gelombang minion (push, freeze, atau slow push) sesuai tujuan strategi.",
+      "example": "Wave management yang tepat membuat lawan kehilangan banyak minion."
+    },
+    {
+      "term": "Slow Push",
+      "meaning": "Membiarkan gelombang minion menumpuk perlahan agar membentuk rombongan besar saat menekan lane.",
+      "example": "Slow push efektif dipersiapkan sebelum tim bergerak ke objektif di sisi lain."
+    },
+    {
+      "term": "Invade",
+      "meaning": "Memasuki area jungle lawan untuk mencuri buff/creep atau mengganggu farming jungler musuh.",
+      "example": "Invade jungle dilakukan saat posisi dan kekuatan awal tim mendukung."
+    },
+    {
+      "term": "Contest",
+      "meaning": "Memperebutkan objektif seperti Turtle atau Lord bersama tim lawan.",
+      "example": "Pastikan jungler dan spell Retribution siap sebelum melakukan contest."
+    },
+    {
+      "term": "Secure",
+      "meaning": "Mengamankan objektif atau target secara pasti tanpa membiarkannya direbut lawan.",
+      "example": "Jungler berupaya secure Lord saat HP objektif berada di jangkauan Retribution."
+    },
+    {
+      "term": "Steal",
+      "meaning": "Merebut objektif (Turtle/Lord/Buff) yang sedang diserang oleh tim lawan.",
+      "example": "Steal Lord sering dilakukan saat kondisi pertempuran masih kacau."
+    },
+    {
+      "term": "Core",
+      "meaning": "Hero utama dalam tim yang menjadi tumpuan damage atau penggerak tempo kemenangan.",
+      "example": "Lindungi core tim agar dapat memberikan damage maksimal saat war."
+    },
+    {
+      "term": "Frontliner",
+      "meaning": "Hero di garis depan yang membuka jalan, menyerap serangan, dan menjaga jarak aman tim.",
+      "example": "Frontliner berdiri di depan untuk menahan tekanan awal lawan."
+    },
+    {
+      "term": "Backliner",
+      "meaning": "Hero di barisan belakang yang memberikan damage atau dukungan dari jarak aman.",
+      "example": "Backliner menjaga jarak dari jangkauan assassin lawan."
+    },
+    {
+      "term": "Engage",
+      "meaning": "Masuk ke dalam pertempuran untuk memulai serangan atau membuka war.",
+      "example": "Engage dilakukan saat posisi lawan sudah terlihat dan tim siap."
+    },
+    {
+      "term": "Disengage",
+      "meaning": "Mundur atau memutus pertempuran ketika situasi menjadi tidak menguntungkan.",
+      "example": "Gunakan skill area/CC untuk disengage saat tim kalah jumlah."
+    },
+    {
+      "term": "Peel",
+      "meaning": "Melindungi rekan setim (terutama core) dari serangan atau kejaran hero lawan.",
+      "example": "Roamer melakukan peel dengan menahan assassin yang mengincar Marksman."
+    },
+    {
+      "term": "Solo Kill",
+      "meaning": "Mengeliminasi lawan dalam duel satu lawan satu tanpa bantuan langsung rekan tim.",
+      "example": "Solo kill di lane dapat membuka keunggulan gold dan plat turret."
+    },
+    {
+      "term": "Assist",
+      "meaning": "Kontribusi dalam proses eliminasi lawan (melalui damage, buff, heal, atau CC) tanpa kill terakhir.",
+      "example": "Assist menunjukkan partisipasi aktif dalam pertempuran tim."
+    },
+    {
+      "term": "KDA",
+      "meaning": "Rasio Kill, Death, dan Assist yang menggambarkan catatan performa dalam pertandingan.",
+      "example": "Menekan jumlah Death membantu menjaga kestabilan KDA dan tempo gold."
+    },
+    {
+      "term": "Gold Lead",
+      "meaning": "Keunggulan total gold tim dibandingkan tim lawan.",
+      "example": "Gold lead memberi keunggulan statistik item saat memasuki pertempuran."
+    },
+    {
+      "term": "Comeback",
+      "meaning": "Membalikkan keadaan dari posisi tertinggal menjadi meraih kemenangan.",
+      "example": "Comeback bisa terjadi jika tim berhasil memenangkan war krusial di late game."
+    },
+    {
+      "term": "Throw",
+      "meaning": "Kehilangan keunggulan besar akibat kesalahan posisi, overextend, atau keputusan tergesa-gesa.",
+      "example": "Memaksakan war tanpa vision sering berujung pada throw keunggulan."
+    },
+    {
+      "term": "Overextend",
+      "meaning": "Maju terlalu jauh ke wilayah lawan tanpa informasi keamanan maupun dukungan tim.",
+      "example": "Overextend sendirian di lane mudah dihukum oleh gank lawan."
+    },
+    {
+      "term": "Check Bush",
+      "meaning": "Memeriksa isi semak menggunakan skill atau pengamatan sebelum melintasinya.",
+      "example": "Selalu check bush sebelum mendekati area Lord."
+    },
+    {
+      "term": "Face Check",
+      "meaning": "Masuk langsung ke semak atau area gelap dengan tubuh hero tanpa pengecekan terlebih dahulu.",
+      "example": "Face check berisiko tinggi terkena kombo sergapan lawan."
+    },
+    {
+      "term": "Combo",
+      "meaning": "Rangkaian penggunaan skill atau serangan berurutan untuk memaksimalkan efek maupun damage.",
+      "example": "Latih urutan combo skill di mode latihan agar eksekusinya konsisten."
+    },
+    {
+      "term": "Passive (Pasif)",
+      "meaning": "Kemampuan bawaan skill atau hero yang bekerja otomatis atau melalui kondisi tertentu.",
+      "example": "Pahami efek pasif agar tahu kapan kekuatan hero sedang berada di puncak."
+    },
+    {
+      "term": "Ultimate",
+      "meaning": "Skill utama ber-cooldown lebih panjang dengan dampak besar bagi pertempuran atau objektif.",
+      "example": "Perhatikan status Ultimate rekan tim sebelum memulai team fight."
+    },
+    {
+      "term": "Battle Spell",
+      "meaning": "Kemampuan pendukung tambahan yang dipilih sebelum pertandingan (seperti Flicker, Retribution, Purify).",
+      "example": "Pemilihan battle spell disesuaikan dengan role dan komposisi lawan."
+    },
+    {
+      "term": "Emblem",
+      "meaning": "Sistem penguatan atribut dan talent yang disesuaikan dengan gaya bermain serta role hero.",
+      "example": "Sesuaikan talent emblem agar selaras dengan kebutuhan sustain atau penetrasi."
+    },
+    {
+      "term": "Talent",
+      "meaning": "Slot penguatan spesifik di dalam sistem Emblem untuk menyesuaikan gaya main hero.",
+      "example": "Pilih talent yang mendukung peran utama hero dalam pertandingan."
+    },
+    {
+      "term": "Map Awareness",
+      "meaning": "Kemampuan membaca informasi pergerakan lawan dan objektif pada mini-map.",
+      "example": "Map awareness yang tajam membantu menghindari gank sebelum terjadi."
+    },
+    {
+      "term": "Ping",
+      "meaning": "Sinyal cepat dalam gim untuk memberi informasi serangan, mundur, atau waspada kepada tim.",
+      "example": "Gunakan ping untuk mengingatkan rekan tim saat musuh menghilang dari lane."
+    },
+    {
+      "term": "Objective Trade",
+      "meaning": "Menukar satu objektif dengan objektif lain saat tidak memungkinkan mempertahankan keduanya.",
+      "example": "Bila Lord sulit dipertahankan, lakukan trade dengan menekan turret di lane lain."
+    }
+  ]
+}

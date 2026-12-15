@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KIRANA MOBILE LEGEND (v1.0.0)</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar">
+      <div class="brand-box">
+        <h1 class="brand-title">KIRANA MOBILE LEGEND</h1>
+        <p class="brand-sub">v1.0.0 • Oleh KIRANA CANTIK</p>
+      </div>
+
+      <div class="nav-group-label">UTAMA</div>
+      <button type="button" class="nav-item active" data-route="dashboard">
+        <span>🏠</span><span>Beranda</span>
+      </button>
+      <button type="button" class="nav-item" data-route="builds">
+        <span>⚔️</span><span>Build & Item</span><span class="nav-badge">Tahap 4</span>
+      </button>
+      <button type="button" class="nav-item" data-route="tier-list">
+        <span>👑</span><span>Tier List & Strategi</span><span class="nav-badge">Tahap 5</span>
+      </button>
+      <button type="button" class="nav-item" data-route="game-info">
+        <span>📖</span><span>Info Game & Kamus</span><span class="nav-badge">Tahap 6</span>
+      </button>
+      <button type="button" class="nav-item" data-route="personal">
+        <span>🎮</span><span>Favorit & Kuis</span><span class="nav-badge">Tahap 7</span>
+      </button>
+
+      <div class="nav-group-label">INFORMASI & AKUN</div>
+      <button type="button" class="nav-item" data-route="search">
+        <span>🔎</span><span>Pencarian Global</span>
+      </button>
+      <button type="button" class="nav-item" data-route="account">
+        <span>👤</span><span>Akun & Preferensi</span><span class="nav-badge">Tahap 8</span>
+      </button>
+      <button type="button" class="nav-item" data-route="admin">
+        <span>🛠️</span><span>Admin Panel</span>
+      </button>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <button type="button" id="mobile-menu-btn" class="icon-btn mobile-only" style="width:36px;height:36px;">☰</button>
+          <span style="font-weight:800;font-size:0.9rem;">KIRANA MOBILE LEGEND</span>
+        </div>
+        <span id="sync-status-badge" class="badge badge-gold">Offline-Ready</span>
+      </header>
+
+      <main id="app-content" class="page-container"></main>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>
